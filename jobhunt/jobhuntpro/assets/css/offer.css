@@ -1,0 +1,26 @@
+.offer__grid {
+  display: grid;
+  gap: 2rem;
+  margin-top: 4rem;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.offer__card {
+  padding: 2rem;
+  border-radius: 10px;
+  text-align: center;
+  background: var(--extra-light);
+  transition: 0.3s;
+}
+
+.offer__card:hover {
+  background: var(--primary-color);
+  color: var(--white);
+  transform: translateY(-5px);
+}
+
+.offer__card h4 {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+}

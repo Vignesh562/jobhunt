@@ -1,0 +1,25 @@
+.jobs__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 4rem;
+}
+
+.job__card {
+  padding: 2rem;
+  border-radius: 10px;
+  background: var(--extra-light);
+  transition: 0.3s;
+}
+
+.job__card:hover {
+  background: var(--primary-color);
+  color: var(--white);
+  transform: scale(1.05);
+}
+
+.job__card h4 {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
