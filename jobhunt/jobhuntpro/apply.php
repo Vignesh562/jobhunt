@@ -1,5 +1,5 @@
 <?php
-ob_start(); // Prevent "headers already sent" errors
+ob_start(); // Prevent "headers already sent" error
 session_start();
 ini_set('display_errors', 1);
 ini_set('display_startup_errors', 1);
@@ -227,3 +227,4 @@ form.addEventListener('submit', function(e) {
 <?php include 'footer.php'; ?>
 </body>
 </html>
+
