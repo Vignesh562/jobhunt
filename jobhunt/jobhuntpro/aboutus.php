@@ -87,7 +87,7 @@
 
     .team-member img {
       display: block;
-      margin: 0 auto 15px; /* centers horizontally and gives bottom space */
+      margin: 0 auto 15px; /* centers horizontally and gives bottom margin */
       width: 100px;
       height: 100px;
       object-fit: cover;
