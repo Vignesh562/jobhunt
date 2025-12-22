@@ -22,7 +22,7 @@
       --shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
     }
 
-    body {
+    body {              
       margin: 0;
       padding: 0;
       font-family: "Poppins", sans-serif;
@@ -166,3 +166,4 @@
 
 </body>
 </html>
+
